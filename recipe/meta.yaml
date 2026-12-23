@@ -1,4 +1,4 @@
-{% set version = "5.2.19" %}
+{% set version = "5.2.20" %}
 
 package:
   name: django
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/D/Django/django-{{ version }}.tar.gz
-  sha256: ad03d8abc51dbff95ebf34b27123cf0c26a3b62db7ba0cd520783686362533d1
+  sha256: 37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57
   patches:
     # Don't need tzdata (pypi) pkg as the conda python package uses the tzdata (non-pypi) pkg
     - remove_tzdata.patch
